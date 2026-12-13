@@ -4,6 +4,6 @@ A simple library that implements a parser for JSON objects described by RFC8259.
 
 |---------+------------------------------------------------------------|
 | source  | git:https://codeberg.org/cage/mu-json.git                 |
-| commit  | a5d85ba                                                    |
+| commit  | 7860873                                                    |
 | systems | mu-json                                                   |
 |---------+------------------------------------------------------------|
